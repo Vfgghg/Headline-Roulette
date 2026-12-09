@@ -1,0 +1,72 @@
+
+/* Headline Roulette - Main Description */
+
+.hr-description {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Generated Headline Container */
+
+.hr-headline-box {
+    background: #fff0f5;
+    border: 1px solid #ffc4d6;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.hr-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #c03970;
+    margin-bottom: 12px;
+}
+
+.hr-headline {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #29212a;
+    margin: 0;
+}
+
+/* Spin Button */
+
+.hr-spin-button {
+    width: 100%;
+    justify-content: center !important;
+    background: #e83e8c !important;
+    border-color: #e83e8c !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    min-height: 42px;
+    margin-bottom: 10px;
+    transition: background 0.2s ease;
+}
+
+.hr-spin-button:hover {
+    background: #c92d75 !important;
+    border-color: #c92d75 !important;
+}
+
+/* Insert Headline Button */
+
+.hr-insert-button {
+    width: 100%;
+    justify-content: center !important;
+    min-height: 40px;
+    font-weight: 600 !important;
+}
+
+/* Disabled Button */
+
+.hr-insert-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
