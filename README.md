@@ -70,8 +70,9 @@ I decided to build it myself, explore WordPress plugin development, experiment w
 It's a small project, but it's mine, and I'm excited to keep improving it.
 
 If you try it, spot something that could be better, or have an idea for a new feature, feel free to open an issue!
-
----
+----
+Have suggestions, ideas for new features, or spotted something that could be better? I'm all ears! Feel free to open an issue or share your thoughts. I'd love to hear from you! ❤️
+----
 
 **Made with curiosity (and probably a little too much time thinking about headlines).** ❤️
 
